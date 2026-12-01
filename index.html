@@ -4,235 +4,429 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex,nofollow">
-  <meta name="description" content="Design preview of TRESORA gift boxes and handcrafted decorative bottles. Not the live store.">
-  <meta name="theme-color" content="#f4eee4">
+  <meta name="description" content="Design preview of TRESORA. Not the live store.">
+  <meta name="theme-color" content="#0d1726">
   <base href="/tresora-3d-preview/">
   <title>TRESORA — Design Preview</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Outfit:wght@300;400;500;600&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,400;0,500;0,600;1,400&family=DM+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap">
   <link rel="stylesheet" href="assets/css/styles.css">
 </head>
 <body>
-  <a class="skip-link" href="#collection">Skip to collection</a>
+  <a class="skip" href="#shop">Skip to collection</a>
 
-  <header class="site-header">
-    <a class="wordmark" href="./">TRESORA</a>
-    <nav class="nav" aria-label="Primary">
-      <a href="#collection">Collection</a>
-      <a href="#story">Story</a>
-      <a class="visit" href="https://tresoragift.com" rel="noopener">Visit the store</a>
-    </nav>
+  <header class="site-header" data-header>
+    <div class="header-in">
+      <button class="icon-btn menu-btn" type="button" data-menu aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <a class="logo" href="./" aria-label="TRESORA home">
+        <img src="assets/img/logo-light.png" alt="TRESORA" width="400" height="282">
+      </a>
+      <nav class="nav" id="site-nav" aria-label="Main">
+        <a href="https://tresoragift.com/collections/all">Shop all</a>
+        <a href="https://tresoragift.com/collections/all?cat=art">Inspired by Art</a>
+        <a href="https://tresoragift.com/collections/all?cat=city">Inspired by City</a>
+        <a href="https://tresoragift.com/collections/all?cat=home">Atelier Home</a>
+        <a href="#reviews">Reviews</a>
+        <a class="nav-acc" href="https://tresoragift.com/account">Account</a>
+      </nav>
+      <form class="search" role="search" action="https://tresoragift.com/collections/all" method="get">
+        <label class="sr" for="q">Search products</label>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        <input id="q" name="q" type="search" placeholder="Search" autocomplete="off">
+      </form>
+      <div class="actions">
+        <button class="icon-btn search-btn" type="button" data-search-toggle aria-label="Search">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        </button>
+        <a class="icon-link" href="https://tresoragift.com/account" aria-label="Account">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.2"/><path d="M5 19c1.6-3.2 4-4.8 7-4.8s5.4 1.6 7 4.8"/></svg>
+          <span class="hide-sm">Account</span>
+        </a>
+        <a class="icon-link" href="https://tresoragift.com/cart" aria-label="Cart">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 7h15l-1.5 9H8L6 7zm0 0L5 4H2"/><circle cx="9" cy="20" r="1.2"/><circle cx="18" cy="20" r="1.2"/></svg>
+        </a>
+      </div>
+    </div>
   </header>
 
   <main>
-    <section class="hero" aria-label="Introduction">
-      <div class="hero-copy">
-        <p class="eyebrow">Atelier of gifts</p>
-        <h1 class="hero-title" data-split>TRESORA</h1>
-        <p class="hero-lede">Gifts inspired by art and cities.</p>
-        <p class="hero-sub">A small collection of artisan gift boxes and hand-decorated glass, composed like still lifes you can give and keep.</p>
-      </div>
-      <div class="hero-still">
-        <div class="hero-frame">
-          <img src="assets/img/gothic-nocturne-decorative-glass-bottle.webp" width="1200" height="1500" alt="Gothic Nocturne handcrafted decorative glass bottle">
-          <p class="hero-caption">Gothic Nocturne</p>
+    <section class="hero" data-hero aria-label="Featured pieces">
+      <figure class="slide is-active">
+        <img src="assets/img/hero-amalfi.webp" width="1800" height="1013" alt="The open Amalfi gift box: lemon-print scarf, straw mini bag, majolica compact, and coastal view">
+        <div class="slide-text">
+          <p class="kicker">Inspired by City · 01</p>
+          <h1 class="slide-title" data-split>Amalfi</h1>
+          <a class="slide-link" href="https://tresoragift.com/products/amalfi-gift-box">Shop Amalfi</a>
+          <p class="slide-price">Amalfi Gift Box · $49.00</p>
         </div>
-      </div>
-    </section>
-
-    <section class="wave-section" aria-label="Gift boxes typography">
-      <p class="eyebrow">From the collection</p>
-      <h2 class="wave-word" data-split>GIFT BOXES</h2>
-      <p class="wave-caption">Each box gathers a city or a painting into one composed present.</p>
-    </section>
-
-    <section class="collection" id="collection">
-      <div class="section-head">
-        <div>
-          <p class="eyebrow">The collection</p>
-          <h2 class="section-title" data-split>Selected pieces</h2>
+      </figure>
+      <figure class="slide">
+        <img src="assets/img/hero-personalized.webp" width="1422" height="1060" alt="White TRESORA gift box with a personalized gold inscription on the lid">
+        <div class="slide-text">
+          <p class="kicker">Personalized · Made for Them</p>
+          <p class="slide-title is-long" data-split>Their Name</p>
+          <a class="slide-link" href="https://tresoragift.com/collections/all">Personalize a Box</a>
+          <p class="slide-price">A name, initials or a few words on the lid · up to 20 characters</p>
         </div>
-        <p class="section-note">A preview of pieces from the live TRESORA shop. Each card opens the real product page.</p>
+      </figure>
+      <figure class="slide">
+        <img src="assets/img/hero-caravaggio-green.webp" width="1800" height="1013" alt="The open Caravaggio Bacchus wine gift box with a forest green cable-knit throw">
+        <div class="slide-text">
+          <p class="kicker">Inspired by Art · 02</p>
+          <p class="slide-title" data-split>Caravaggio</p>
+          <a class="slide-link" href="https://tresoragift.com/products/caravaggio-bacchus-wine-gift-box">Shop Caravaggio</a>
+          <p class="slide-price">Caravaggio Bacchus Wine Gift Box · $69.00</p>
+        </div>
+      </figure>
+      <figure class="slide">
+        <img src="assets/img/hero-gothic-romance.webp" width="1800" height="1013" alt="Gothic Romance hand-decorated glass bottle with a black rose, on a carved wooden surface">
+        <div class="slide-text">
+          <p class="kicker">Atelier Home · 03</p>
+          <p class="slide-title is-long" data-split>Gothic Romance</p>
+          <a class="slide-link" href="https://tresoragift.com/products/gothic-romance-decorative-glass-bottle">View Gothic Romance</a>
+          <p class="slide-price">Gothic Romance Handcrafted Decorative Glass Bottle · Sold out</p>
+        </div>
+      </figure>
+      <figure class="slide">
+        <img src="assets/img/hero-paris.webp" width="1800" height="1013" alt="The open Paris gift box: pearl beaded evening bag, black and white silk scarf, black lace bow">
+        <div class="slide-text">
+          <p class="kicker">Inspired by City · 04</p>
+          <p class="slide-title" data-split>Paris</p>
+          <a class="slide-link" href="https://tresoragift.com/products/paris-gift-box">Shop Paris</a>
+          <p class="slide-price">Paris Gift Box · $59.00</p>
+        </div>
+      </figure>
+      <figure class="slide">
+        <img src="assets/img/hero-gothic-trio.webp" width="1800" height="1013" alt="Three hand-decorated gothic pieces: a portrait vase and decorative bottles">
+        <div class="slide-text">
+          <p class="kicker">Atelier Home · 05</p>
+          <p class="slide-title is-long" data-split>Gothic Portraits</p>
+          <a class="slide-link" href="https://tresoragift.com/products/gothic-portraits-decorative-glass-vase">Shop Gothic Portraits</a>
+          <p class="slide-price">Gothic Portraits Handcrafted Decorative Glass Vase · $50.00</p>
+        </div>
+      </figure>
+      <figure class="slide">
+        <img src="assets/img/hero-new-york.webp" width="1800" height="1013" alt="The open New York gift box: silver cage handbag and 1920s newspaper-print silk scarf">
+        <div class="slide-text">
+          <p class="kicker">Inspired by City · 06</p>
+          <p class="slide-title is-long" data-split>New York</p>
+          <a class="slide-link" href="https://tresoragift.com/products/new-york-gift-box">Shop New York</a>
+          <p class="slide-price">New York Gift Box · $49.00</p>
+        </div>
+      </figure>
+      <figure class="slide">
+        <img src="assets/img/hero-caravaggio-red.webp" width="1800" height="1013" alt="The open Caravaggio Bacchus wine gift box with a red cable-knit throw">
+        <div class="slide-text">
+          <p class="kicker">Inspired by Art · 07</p>
+          <p class="slide-title" data-split>Caravaggio</p>
+          <a class="slide-link" href="https://tresoragift.com/products/caravaggio-bacchus-wine-gift-box">Shop Caravaggio</a>
+          <p class="slide-price">Caravaggio Bacchus Wine Gift Box · $69.00</p>
+        </div>
+      </figure>
+      <figure class="slide">
+        <img src="assets/img/hero-van-gogh.webp" width="1800" height="1013" alt="The open Van Gogh Almond Blossom gift box with light blue pearl tulle and blue glass">
+        <div class="slide-text">
+          <p class="kicker">Inspired by Art · 08</p>
+          <p class="slide-title is-long" data-split>Van Gogh</p>
+          <a class="slide-link" href="https://tresoragift.com/products/van-gogh-almond-blossom-gift-box">Shop Van Gogh</a>
+          <p class="slide-price">Van Gogh Almond Blossom Gift Box · $54.00</p>
+        </div>
+      </figure>
+      <figure class="slide">
+        <img src="assets/img/hero-crow-roses.webp" width="960" height="1200" alt="Crow &amp; Roses handcrafted decorative glass bottle with red and black roses">
+        <div class="slide-text">
+          <p class="kicker">Atelier Home · 09</p>
+          <p class="slide-title is-long" data-split>Crow &amp; Roses</p>
+          <a class="slide-link" href="https://tresoragift.com/products/crow-roses-decorative-bottle">Shop Crow &amp; Roses</a>
+          <p class="slide-price">Crow &amp; Roses Handcrafted Decorative Glass Bottle · $40.00</p>
+        </div>
+      </figure>
+      <figure class="slide">
+        <img src="assets/img/hero-sargent.webp" width="1200" height="900" alt="The open John Sargent The Wineglasses gift box with two stemless wine glasses">
+        <div class="slide-text">
+          <p class="kicker">Inspired by Art · 10</p>
+          <p class="slide-title" data-split>Sargent</p>
+          <a class="slide-link" href="https://tresoragift.com/products/sargent-the-wineglasses-wine-gift-box">Shop Sargent</a>
+          <p class="slide-price">John Sargent The Wineglasses Gift Box · $59.00</p>
+        </div>
+      </figure>
+
+      <div class="hero-nav" role="tablist" aria-label="Slides">
+        <button class="dot" type="button" aria-label="Slide 1, Amalfi" aria-current="true"><span></span></button>
+        <button class="dot" type="button" aria-label="Slide 2, Personalized"><span></span></button>
+        <button class="dot" type="button" aria-label="Slide 3, Caravaggio"><span></span></button>
+        <button class="dot" type="button" aria-label="Slide 4, Gothic Romance"><span></span></button>
+        <button class="dot" type="button" aria-label="Slide 5, Paris"><span></span></button>
+        <button class="dot" type="button" aria-label="Slide 6, Gothic Portraits"><span></span></button>
+        <button class="dot" type="button" aria-label="Slide 7, New York"><span></span></button>
+        <button class="dot" type="button" aria-label="Slide 8, Caravaggio red"><span></span></button>
+        <button class="dot" type="button" aria-label="Slide 9, Van Gogh"><span></span></button>
+        <button class="dot" type="button" aria-label="Slide 10, Crow and Roses"><span></span></button>
+        <button class="dot" type="button" aria-label="Slide 11, Sargent"><span></span></button>
       </div>
-
-      <div class="grid">
-        <a class="card" href="https://tresoragift.com/products/gothic-nocturne-decorative-glass-bottle" rel="noopener">
-          <div class="card-media">
-            <img class="img-primary" src="assets/img/gothic-nocturne-decorative-glass-bottle.webp" width="1200" height="1500" alt="Gothic Nocturne Handcrafted Decorative Glass Bottle">
-            <img class="img-alt" src="assets/img/gothic-nocturne-decorative-glass-bottle-alt.webp" width="1200" height="1500" alt="" aria-hidden="true">
-          </div>
-          <div class="card-body">
-            <span class="card-type">Decorative Bottle</span>
-            <h3 class="card-title">Gothic Nocturne Handcrafted Decorative Glass Bottle</h3>
-            <span class="card-price">$75.00</span>
-          </div>
-        </a>
-
-        <a class="card" href="https://tresoragift.com/products/amalfi-coast-decorative-glass-bottle-lemons-flowers" rel="noopener">
-          <div class="card-media">
-            <img class="img-primary" src="assets/img/amalfi-coast-decorative-glass-bottle-lemons-flowers.webp" width="1254" height="1254" alt="Amalfi Coast Decorative Glass Bottle — Lemons &amp; Flowers">
-            <img class="img-alt" src="assets/img/amalfi-coast-decorative-glass-bottle-lemons-flowers-alt.webp" width="1254" height="1254" alt="" aria-hidden="true">
-          </div>
-          <div class="card-body">
-            <span class="card-type">Decorative Bottle</span>
-            <h3 class="card-title">Amalfi Coast Decorative Glass Bottle — Lemons &amp; Flowers</h3>
-            <span class="card-price">$99.00</span>
-          </div>
-        </a>
-
-        <a class="card" href="https://tresoragift.com/products/gothic-portraits-decorative-glass-vase" rel="noopener">
-          <div class="card-media">
-            <img class="img-primary" src="assets/img/gothic-portraits-decorative-glass-vase.webp" width="1200" height="1500" alt="Gothic Portraits Handcrafted Decorative Glass Vase">
-            <img class="img-alt" src="assets/img/gothic-portraits-decorative-glass-vase-alt.webp" width="1200" height="1500" alt="" aria-hidden="true">
-          </div>
-          <div class="card-body">
-            <span class="card-type">Decorative Vase</span>
-            <h3 class="card-title">Gothic Portraits Handcrafted Decorative Glass Vase</h3>
-            <span class="card-price">$50.00</span>
-          </div>
-        </a>
-
-        <a class="card" href="https://tresoragift.com/products/crow-roses-decorative-bottle" rel="noopener">
-          <div class="card-media">
-            <img class="img-primary" src="assets/img/crow-roses-decorative-bottle.webp" width="1200" height="1500" alt="Crow &amp; Roses Handcrafted Decorative Glass Bottle">
-            <img class="img-alt" src="assets/img/crow-roses-decorative-bottle-alt.webp" width="1200" height="1500" alt="" aria-hidden="true">
-          </div>
-          <div class="card-body">
-            <span class="card-type">Decorative Bottle</span>
-            <h3 class="card-title">Crow &amp; Roses Handcrafted Decorative Glass Bottle</h3>
-            <span class="card-price">$40.00</span>
-          </div>
-        </a>
-
-        <a class="card" href="https://tresoragift.com/products/paris-gift-box" rel="noopener">
-          <div class="card-media">
-            <img class="img-primary" src="assets/img/paris-gift-box.webp" width="1400" height="1126" alt="Paris Gift Box with Pearl Beaded Mini Bag and Bow Earrings">
-            <img class="img-alt" src="assets/img/paris-gift-box-alt.webp" width="1336" height="1124" alt="" aria-hidden="true">
-          </div>
-          <div class="card-body">
-            <span class="card-type">Gift Box</span>
-            <h3 class="card-title">Paris Gift Box with Pearl Beaded Mini Bag and Bow Earrings</h3>
-            <span class="card-price">$59.00</span>
-          </div>
-        </a>
-
-        <a class="card" href="https://tresoragift.com/products/amalfi-gift-box" rel="noopener">
-          <div class="card-media">
-            <img class="img-primary" src="assets/img/amalfi-gift-box.webp" width="1400" height="1141" alt="Amalfi Coast Gift Box with Raffia Mini Bag and Lemon Necklace">
-            <img class="img-alt" src="assets/img/amalfi-gift-box-alt.webp" width="1400" height="1050" alt="" aria-hidden="true">
-          </div>
-          <div class="card-body">
-            <span class="card-type">Gift Box</span>
-            <h3 class="card-title">Amalfi Coast Gift Box with Raffia Mini Bag and Lemon Necklace</h3>
-            <span class="card-price">$49.00</span>
-          </div>
-        </a>
-
-        <a class="card" href="https://tresoragift.com/products/barcelona-gift-box" rel="noopener">
-          <div class="card-media">
-            <img class="img-primary" src="assets/img/barcelona-gift-box.webp" width="1400" height="1137" alt="Barcelona Gift Box with Gold-Tone Mini Fan Clutch and Mosaic Accessories">
-            <img class="img-alt" src="assets/img/barcelona-gift-box-alt.webp" width="1400" height="788" alt="" aria-hidden="true">
-          </div>
-          <div class="card-body">
-            <span class="card-type">Gift Box</span>
-            <h3 class="card-title">Barcelona Gift Box with Gold-Tone Mini Fan Clutch and Mosaic Accessories</h3>
-            <span class="card-price">$59.00</span>
-          </div>
-        </a>
-
-        <a class="card" href="https://tresoragift.com/products/new-york-gift-box" rel="noopener">
-          <div class="card-media">
-            <img class="img-primary" src="assets/img/new-york-gift-box.webp" width="1400" height="1128" alt="New York Gift Box with Art Deco Mini Clutch and Earrings">
-            <img class="img-alt" src="assets/img/new-york-gift-box-alt.webp" width="1400" height="1050" alt="" aria-hidden="true">
-          </div>
-          <div class="card-body">
-            <span class="card-type">Gift Box</span>
-            <h3 class="card-title">New York Gift Box with Art Deco Mini Clutch and Earrings</h3>
-            <span class="card-price">$49.00</span>
-          </div>
-        </a>
-
-        <a class="card" href="https://tresoragift.com/products/elegant-pearl-earring-table-gift-box" rel="noopener">
-          <div class="card-media">
-            <img class="img-primary" src="assets/img/elegant-pearl-earring-table-gift-box.webp" width="1280" height="960" alt="Vermeer Table Runner Gift Box — Girl with a Pearl Earring">
-            <img class="img-alt" src="assets/img/elegant-pearl-earring-table-gift-box-alt.webp" width="1280" height="960" alt="" aria-hidden="true">
-          </div>
-          <div class="card-body">
-            <span class="card-type">Gift Box</span>
-            <h3 class="card-title">Vermeer Table Runner Gift Box — Girl with a Pearl Earring</h3>
-            <span class="card-price">$59.00</span>
-          </div>
-        </a>
-
-        <a class="card" href="https://tresoragift.com/products/van-gogh-almond-blossom-gift-box" rel="noopener">
-          <div class="card-media">
-            <img class="img-primary" src="assets/img/van-gogh-almond-blossom-gift-box.webp" width="1280" height="960" alt="Van Gogh Almond Blossom Gift Box">
-            <img class="img-alt" src="assets/img/van-gogh-almond-blossom-gift-box-alt.webp" width="1280" height="960" alt="" aria-hidden="true">
-          </div>
-          <div class="card-body">
-            <span class="card-type">Gift Box</span>
-            <h3 class="card-title">Van Gogh Almond Blossom Gift Box</h3>
-            <span class="card-price">$54.00</span>
-          </div>
-        </a>
-
-        <a class="card" href="https://tresoragift.com/products/caravaggio-bacchus-wine-gift-box" rel="noopener">
-          <div class="card-media">
-            <img class="img-primary" src="assets/img/caravaggio-bacchus-wine-gift-box.webp" width="1280" height="960" alt="Caravaggio Bacchus Wine Gift Box">
-            <img class="img-alt" src="assets/img/caravaggio-bacchus-wine-gift-box-alt.webp" width="1280" height="960" alt="" aria-hidden="true">
-          </div>
-          <div class="card-body">
-            <span class="card-type">Gift Box</span>
-            <h3 class="card-title">Caravaggio Bacchus Wine Gift Box</h3>
-            <span class="card-price">$69.00</span>
-          </div>
-        </a>
-
-        <a class="card" href="https://tresoragift.com/products/klimt-the-kiss-gift-box" rel="noopener">
-          <div class="card-media">
-            <img class="img-primary" src="assets/img/klimt-the-kiss-gift-box.webp" width="1280" height="960" alt="Klimt The Kiss Gift Box">
-            <img class="img-alt" src="assets/img/klimt-the-kiss-gift-box-alt.webp" width="1400" height="1109" alt="" aria-hidden="true">
-          </div>
-          <div class="card-body">
-            <span class="card-type">Gift Box</span>
-            <h3 class="card-title">Klimt The Kiss Gift Box</h3>
-            <span class="card-price">$59.00</span>
-          </div>
-        </a>
-      </div>
+      <button class="hero-pause" type="button" data-pause aria-pressed="false" aria-label="Pause slideshow"><span class="pause-icon"></span></button>
     </section>
 
-    <section class="story" id="story">
-      <div class="story-text">
-        <p class="eyebrow">The atelier</p>
-        <h2 data-split>Made to be kept</h2>
-        <p class="lead">TRESORA composes gift boxes after cities and works of art, and decorative bottles painted and layered by hand.</p>
-        <p>Every piece is a small still life: lemons of the Amalfi Coast, the night quiet of a gothic bottle, the gold of Klimt, the pearl light of Vermeer. This page is a design study of how those pieces can move on the screen. Shopping happens in the live store.</p>
-      </div>
-      <div class="story-photos">
-        <figure>
-          <img src="assets/img/story-amalfi.webp" width="1254" height="1254" alt="Detail of the Amalfi Coast decorative glass bottle">
-          <figcaption>Amalfi Coast bottle</figcaption>
-        </figure>
-        <figure>
-          <img src="assets/img/story-nocturne.webp" width="1200" height="1500" alt="Detail of the Gothic Nocturne decorative glass bottle">
-          <figcaption>Gothic Nocturne</figcaption>
-        </figure>
+    <div id="shop">
+      <section class="section" id="city" aria-labelledby="cities-title">
+        <header class="zhead">
+          <h2 id="cities-title" data-split>Cities</h2>
+          <p>Paris, Barcelona, New York, Amalfi.</p>
+          <a href="https://tresoragift.com/collections/all?cat=city">View all 4</a>
+        </header>
+        <div class="grid cols-2">
+          <a class="card" href="https://tresoragift.com/products/paris-gift-box">
+            <div class="card-media">
+              <img class="img-primary" src="assets/img/card-paris.webp" width="1200" height="966" alt="Paris Gift Box" loading="lazy">
+              <img class="img-alt" src="assets/img/card-paris-alt.webp" width="1336" height="1124" alt="" aria-hidden="true" loading="lazy">
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">Paris Gift Box</h3>
+              <p class="card-price">$59.00</p>
+            </div>
+          </a>
+          <a class="card" href="https://tresoragift.com/products/barcelona-gift-box">
+            <div class="card-media">
+              <img class="img-primary" src="assets/img/card-barcelona.webp" width="1200" height="974" alt="Barcelona Gift Box" loading="lazy">
+              <img class="img-alt" src="assets/img/card-barcelona-alt.webp" width="1400" height="788" alt="" aria-hidden="true" loading="lazy">
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">Barcelona Gift Box</h3>
+              <p class="card-price">$59.00</p>
+            </div>
+          </a>
+          <a class="card" href="https://tresoragift.com/products/new-york-gift-box">
+            <div class="card-media">
+              <img class="img-primary" src="assets/img/card-new-york.webp" width="1200" height="967" alt="New York Gift Box" loading="lazy">
+              <img class="img-alt" src="assets/img/card-new-york-alt.webp" width="1400" height="1050" alt="" aria-hidden="true" loading="lazy">
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">New York Gift Box</h3>
+              <p class="card-price">$49.00</p>
+            </div>
+          </a>
+          <a class="card" href="https://tresoragift.com/products/amalfi-gift-box">
+            <div class="card-media">
+              <img class="img-primary" src="assets/img/card-amalfi.webp" width="1200" height="978" alt="Amalfi Gift Box" loading="lazy">
+              <img class="img-alt" src="assets/img/card-amalfi-alt.webp" width="1400" height="1050" alt="" aria-hidden="true" loading="lazy">
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">Amalfi Gift Box</h3>
+              <p class="card-price">$49.00</p>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <section class="section" id="art" aria-labelledby="art-title">
+        <header class="zhead">
+          <h2 id="art-title" data-split>Art</h2>
+          <p>Klimt, Vermeer, Van Gogh, Caravaggio, Sargent.</p>
+          <a href="https://tresoragift.com/collections/all?cat=art">View all 6</a>
+        </header>
+        <div class="grid cols-3">
+          <a class="card" href="https://tresoragift.com/products/caravaggio-bacchus-wine-gift-box">
+            <div class="card-media">
+              <img class="img-primary" src="assets/img/card-caravaggio.webp" width="1200" height="900" alt="Caravaggio Bacchus Wine Gift Box" loading="lazy">
+              <img class="img-alt" src="assets/img/card-caravaggio-alt.webp" width="1280" height="960" alt="" aria-hidden="true" loading="lazy">
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">Caravaggio Bacchus Wine Gift Box</h3>
+              <p class="card-price">$69.00</p>
+              <p class="card-note">2 colors</p>
+            </div>
+          </a>
+          <a class="card" href="https://tresoragift.com/products/vermeer-girl-with-a-pearl-earring-gift-box">
+            <div class="card-media">
+              <img class="img-primary" src="assets/img/card-vermeer-throw.webp" width="1200" height="900" alt="Vermeer Girl with a Pearl Earring Gift Box" loading="lazy">
+              <img class="img-alt" src="assets/img/card-vermeer-throw-alt.webp" width="1280" height="960" alt="" aria-hidden="true" loading="lazy">
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">Vermeer Girl with a Pearl Earring Gift Box</h3>
+              <p class="card-price">$65.00</p>
+              <p class="card-note">2 colors</p>
+            </div>
+          </a>
+          <a class="card" href="https://tresoragift.com/products/klimt-the-kiss-gift-box">
+            <div class="card-media">
+              <img class="img-primary" src="assets/img/card-klimt.webp" width="1200" height="900" alt="Klimt The Kiss Gift Box" loading="lazy">
+              <img class="img-alt" src="assets/img/card-klimt-alt.webp" width="1400" height="1109" alt="" aria-hidden="true" loading="lazy">
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">Klimt The Kiss Gift Box</h3>
+              <p class="card-price">$59.00</p>
+            </div>
+          </a>
+          <a class="card" href="https://tresoragift.com/products/van-gogh-almond-blossom-gift-box">
+            <div class="card-media">
+              <img class="img-primary" src="assets/img/card-van-gogh.webp" width="1200" height="900" alt="Van Gogh Almond Blossom Gift Box" loading="lazy">
+              <img class="img-alt" src="assets/img/card-van-gogh-alt.webp" width="1280" height="960" alt="" aria-hidden="true" loading="lazy">
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">Van Gogh Almond Blossom Gift Box</h3>
+              <p class="card-price">$54.00</p>
+            </div>
+          </a>
+          <a class="card" href="https://tresoragift.com/products/sargent-the-wineglasses-wine-gift-box">
+            <div class="card-media">
+              <img class="img-primary" src="assets/img/card-sargent.webp" width="1200" height="900" alt="John Sargent The Wineglasses Gift Box" loading="lazy">
+              <img class="img-alt" src="assets/img/card-sargent-alt.webp" width="1400" height="1050" alt="" aria-hidden="true" loading="lazy">
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">John Sargent The Wineglasses Gift Box</h3>
+              <p class="card-price">$59.00</p>
+            </div>
+          </a>
+          <a class="card" href="https://tresoragift.com/products/elegant-pearl-earring-table-gift-box">
+            <div class="card-media">
+              <img class="img-primary" src="assets/img/card-vermeer-table.webp" width="1200" height="900" alt="Elegant Girl Pearl Earring Gift Box" loading="lazy">
+              <img class="img-alt" src="assets/img/card-vermeer-table-alt.webp" width="1280" height="960" alt="" aria-hidden="true" loading="lazy">
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">Elegant Girl Pearl Earring Gift Box</h3>
+              <p class="card-price">$59.00</p>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <section class="section" id="home" aria-labelledby="home-title">
+        <header class="zhead">
+          <h2 id="home-title" data-split>Atelier Home</h2>
+          <p>Handmade decorative glass.</p>
+          <a href="https://tresoragift.com/collections/all?cat=home">View all 7</a>
+        </header>
+        <div class="grid cols-2">
+          <a class="card" href="https://tresoragift.com/products/amalfi-coast-decorative-glass-bottle-lemons-flowers">
+            <div class="card-media">
+              <img class="img-primary" src="assets/img/card-amalfi-bottle.webp" width="1254" height="1254" alt="Amalfi Coast Decorative Glass Bottle — Lemons &amp; Flowers" loading="lazy">
+              <img class="img-alt" src="assets/img/card-amalfi-bottle-alt.webp" width="1254" height="1254" alt="" aria-hidden="true" loading="lazy">
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">Amalfi Coast Decorative Glass Bottle — Lemons &amp; Flowers</h3>
+              <p class="card-price">$99.00</p>
+            </div>
+          </a>
+          <a class="card" href="https://tresoragift.com/products/crow-roses-decorative-bottle">
+            <div class="card-media">
+              <img class="img-primary" src="assets/img/card-crow-roses.webp" width="1200" height="1500" alt="Crow &amp; Roses Handcrafted Decorative Glass Bottle" loading="lazy">
+              <img class="img-alt" src="assets/img/card-crow-roses-alt.webp" width="1200" height="1500" alt="" aria-hidden="true" loading="lazy">
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">Crow &amp; Roses Handcrafted Decorative Glass Bottle</h3>
+              <p class="card-price">$40.00</p>
+            </div>
+          </a>
+          <a class="card" href="https://tresoragift.com/products/gothic-portraits-decorative-glass-vase">
+            <div class="card-media">
+              <img class="img-primary" src="assets/img/card-gothic-portraits.webp" width="1200" height="1500" alt="Gothic Portraits Handcrafted Decorative Glass Vase" loading="lazy">
+              <img class="img-alt" src="assets/img/card-gothic-portraits-alt.webp" width="1200" height="1500" alt="" aria-hidden="true" loading="lazy">
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">Gothic Portraits Handcrafted Decorative Glass Vase</h3>
+              <p class="card-price">$50.00</p>
+            </div>
+          </a>
+          <a class="card" href="https://tresoragift.com/products/vintage-christmas-decoupage-ornaments">
+            <div class="card-media">
+              <img class="img-primary" src="assets/img/card-ornaments.webp" width="1400" height="1867" alt="Vintage Christmas Decoupage Ornament Set" loading="lazy">
+              <img class="img-alt" src="assets/img/card-ornaments-alt.webp" width="1400" height="1867" alt="" aria-hidden="true" loading="lazy">
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">Vintage Christmas Decoupage Ornament Set</h3>
+              <p class="card-price">From $17.00</p>
+            </div>
+          </a>
+          <a class="card" href="https://tresoragift.com/products/gothic-nocturne-decorative-glass-bottle">
+            <div class="card-media">
+              <img class="img-primary" src="assets/img/card-gothic-nocturne.webp" width="1200" height="1500" alt="Gothic Nocturne Handcrafted Decorative Glass Bottle" loading="lazy">
+              <img class="img-alt" src="assets/img/card-gothic-nocturne-alt.webp" width="1200" height="1500" alt="" aria-hidden="true" loading="lazy">
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">Gothic Nocturne Handcrafted Decorative Glass Bottle</h3>
+              <p class="card-price">$75.00</p>
+            </div>
+          </a>
+        </div>
+      </section>
+    </div>
+
+    <section class="section reviews" id="reviews" aria-labelledby="reviews-title">
+      <header class="zhead">
+        <h2 id="reviews-title" data-split>Reviews</h2>
+      </header>
+      <p class="review-line">
+        <strong>5.00</strong>
+        <span class="stars" aria-hidden="true">★★★★★</span>
+        <span>from 4 verified reviews on the live store.</span>
+        <a href="https://tresoragift.com/#reviews">Read reviews at tresoragift.com</a>
+      </p>
+    </section>
+
+    <section class="section news-sec" aria-labelledby="news-title">
+      <div class="news">
+        <h2 id="news-title" data-split>Newsletter</h2>
+        <p>New city and art collections, a few times a year.</p>
+        <a class="news-link" href="https://tresoragift.com">Subscribe on the live store</a>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="brand">TRESORA</div>
-    <p class="preview-note">Design preview, not the live store — visit <a href="https://tresoragift.com">tresoragift.com</a></p>
-    <p class="footer-right">All pieces shown are from the TRESORA collection.</p>
+    <div class="footer-top">
+      <div class="brand">
+        <img src="assets/img/logo-light.png" alt="TRESORA" width="400" height="282">
+        <p>Gifts inspired by art, cities, and beautiful moments. Curated with intention. Made to be remembered.</p>
+        <div class="social">
+          <a href="https://www.instagram.com/tresora.gift/">Instagram</a>
+          <a href="https://www.tiktok.com/@tresorastore">TikTok</a>
+          <a href="https://www.facebook.com/TRESORAgifts">Facebook</a>
+          <a href="https://www.pinterest.com/TRESORAgift/">Pinterest</a>
+          <a href="https://www.etsy.com/shop/TRESORAgift">Etsy</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h3>Shop</h3>
+        <a href="https://tresoragift.com/collections/all">All products</a>
+        <a href="https://tresoragift.com/collections/all?cat=art">Inspired by Art</a>
+        <a href="https://tresoragift.com/collections/all?cat=city">Inspired by City</a>
+        <a href="https://tresoragift.com/collections/all?cat=home">Atelier Home</a>
+      </div>
+      <div class="footer-col">
+        <h3>Client care</h3>
+        <a href="https://tresoragift.com/pages/contact">Contact us</a>
+        <a href="https://tresoragift.com/pages/shipping-policy">Shipping</a>
+        <a href="https://tresoragift.com/pages/return-policy">Returns &amp; refunds</a>
+        <a href="https://tresoragift.com/pages/faq">FAQ</a>
+        <a href="https://tresoragift.com/pages/about-us">About TRESORA</a>
+        <a href="https://tresoragift.com/blogs/news">Journal</a>
+      </div>
+      <div class="footer-col">
+        <h3>Account</h3>
+        <a href="https://tresoragift.com/account">Sign in</a>
+        <a href="https://tresoragift.com/account/register">Create account</a>
+        <a href="https://tresoragift.com/cart">Your cart</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="preview-note">Design preview, not the live store — visit <a href="https://tresoragift.com">tresoragift.com</a></p>
+      <p>© 2026 TRESORA</p>
+      <p>Secure checkout · Visa · Mastercard · Amex · Apple Pay · Google Pay</p>
+      <div class="policies">
+        <a href="https://tresoragift.com/pages/privacy-policies">Privacy policy</a>
+        <a href="https://tresoragift.com/pages/return-policy">Refund policy</a>
+        <a href="https://tresoragift.com/pages/terms-of-service">Terms of service</a>
+        <a href="https://tresoragift.com/pages/shipping-policy">Shipping policy</a>
+      </div>
+    </div>
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js" defer></script>
-  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js" defer></script>
   <script src="assets/js/main.js" defer></script>
 </body>
 </html>
