@@ -180,7 +180,7 @@ svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width:
   z-index: 2;
   left: var(--pad);
   right: var(--pad);
-  bottom: 104px;
+  bottom: 120px;
   display: flex;
   flex-direction: column;
   align-items: flex-start;
@@ -205,15 +205,19 @@ svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width:
   opacity: 0.85;
   margin: 0;
 }
-/* Accent typography — photo stays dominant; not a full-screen wordmark */
+/* Large, unmistakable hero titles — photo still fills the frame behind them */
 .slide-title {
   margin: 0;
-  font: 400 clamp(44px, 7vw, 108px)/0.9 var(--head);
-  letter-spacing: -0.01em;
+  font: 400 clamp(52px, 10vw, 180px)/0.86 var(--head);
+  letter-spacing: -0.02em;
   text-transform: uppercase;
-  perspective: 800px;
+  perspective: 1000px;
+  cursor: pointer;
+  touch-action: pan-y;
+  position: relative;
+  z-index: 2;
 }
-.slide-title.is-long { font-size: clamp(36px, 5.6vw, 84px); }
+.slide-title.is-long { font-size: clamp(44px, 8vw, 140px); }
 .slide-link {
   margin-top: 10px;
   font: 500 11px/1 var(--body);
@@ -292,15 +296,21 @@ svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width:
   border-bottom: 7px solid transparent;
 }
 
-/* Letter split */
-.word { display: inline-flex; white-space: nowrap; perspective: 800px; }
+/* Letter split — overflow visible so letters can scatter past their boxes */
+.word { display: inline-flex; white-space: nowrap; perspective: 1000px; }
 .word-space { display: inline-block; width: 0.28em; }
-.char-mask { display: inline-block; overflow: hidden; perspective: 900px; line-height: 1; }
+.char-mask {
+  display: inline-block;
+  overflow: visible;
+  perspective: 1000px;
+  line-height: 1;
+}
 .letter-tilt, .letter {
   display: inline-block;
   transform-style: preserve-3d;
   transform-origin: 50% 80%;
   backface-visibility: hidden;
+  will-change: transform;
 }
 
 /* Collection sections */
@@ -313,14 +323,18 @@ svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width:
 .section:first-of-type { padding-top: 72px; }
 .zhead {
   display: flex;
-  align-items: baseline;
+  align-items: flex-end;
   gap: 8px 24px;
   flex-wrap: wrap;
-  margin-bottom: 28px;
+  margin-bottom: 36px;
 }
 .zhead h2 {
-  font: 400 clamp(30px, 3vw, 44px)/1 var(--head);
-  perspective: 700px;
+  flex: 1 1 100%;
+  width: 100%;
+  font: 400 clamp(3rem, 7vw, 8rem)/0.9 var(--head);
+  perspective: 1000px;
+  cursor: pointer;
+  touch-action: pan-y;
 }
 .zhead p { font-size: 12px; letter-spacing: 0.06em; color: var(--muted); }
 .zhead a {
@@ -341,6 +355,8 @@ svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width:
 }
 .grid.cols-2 { --cols: 2; }
 .grid.cols-3 { --cols: 3; }
+.grid .span-wide { grid-column: 1 / -1; }
+.span-wide .card-media { aspect-ratio: 21 / 9; }
 
 .card {
   display: flex;
@@ -391,33 +407,115 @@ svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width:
   color: var(--ink);
 }
 
-/* Reviews / newsletter */
-.reviews { padding-bottom: 0; }
+/* Full-width typography band */
+.word-band {
+  position: relative;
+  min-height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  margin-top: clamp(48px, 6vw, 96px);
+  background: #0d1726;
+}
+.word-band img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+}
+.word-band::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, #080e1873, #080e1866 40%, #080e18a8);
+  pointer-events: none;
+}
+.wave-word {
+  position: relative;
+  z-index: 1;
+  margin: 0;
+  padding: 0 var(--pad);
+  font: 400 clamp(3.4rem, 14vw, 18vw)/0.85 var(--head);
+  letter-spacing: -0.03em;
+  text-transform: uppercase;
+  color: #fff;
+  text-shadow: 0 2px 28px rgba(0,0,0,.35);
+  perspective: 1000px;
+  text-align: center;
+  cursor: pointer;
+  touch-action: pan-y;
+}
+
+/* Reviews / newsletter — full-bleed photo banners */
+.promo {
+  position: relative;
+  min-height: 70vh;
+  display: flex;
+  align-items: flex-end;
+  overflow: hidden;
+  color: #fff;
+  margin-top: clamp(48px, 6vw, 80px);
+}
+.promo-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+}
+.promo::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, #080e1833, #080e1800 30%, #080e18c4);
+  pointer-events: none;
+}
+.promo-inner {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: var(--wrap);
+  margin: 0 auto;
+  padding: clamp(72px, 10vw, 140px) var(--pad);
+}
+.promo h2 {
+  margin: 0 0 22px;
+  font: 400 clamp(3rem, 7vw, 8rem)/0.9 var(--head);
+  perspective: 1000px;
+  cursor: pointer;
+  touch-action: pan-y;
+}
 .review-line {
   display: flex;
   align-items: baseline;
   gap: 12px 20px;
   flex-wrap: wrap;
-  font-size: 15px;
-  color: var(--muted);
+  font-size: clamp(16px, 2vw, 22px);
+  color: #fff;
+  margin: 0 0 28px;
 }
-.review-line strong { color: var(--ink); font-weight: 500; }
+.review-line strong { font-weight: 500; }
 .stars { color: var(--star); letter-spacing: 0.08em; }
-.review-line a { border-bottom: 1px solid currentColor; padding-bottom: 2px; }
-
-.news-sec { padding-bottom: clamp(72px, 9vw, 140px); }
-.news {
-  max-width: 560px;
+.promo .lede {
+  margin: 0 0 28px;
+  max-width: 22em;
+  font-size: clamp(16px, 2vw, 20px);
+  color: rgba(255,255,255,.86);
 }
-.news p { margin: 12px 0 22px; color: var(--muted); font-size: 14px; }
 .news-link {
   display: inline-block;
   font: 500 11px/1 var(--body);
   letter-spacing: 0.22em;
   text-transform: uppercase;
+  color: #fff;
   padding-bottom: 6px;
-  border-bottom: 1px solid currentColor;
+  border-bottom: 1px solid rgba(255,255,255,.8);
 }
+.news-link:hover { border-bottom-color: transparent; }
 
 /* Footer */
 .site-footer {
@@ -537,9 +635,11 @@ svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width:
 @media (max-width: 749px) {
   :root { --hh: 58px; --gap: 16px; --pad: 20px; }
   .logo img { height: 38px; }
-  .slide-text { bottom: 92px; gap: 10px; }
-  .slide-title { font-size: clamp(40px, 11vw, 68px); }
-  .slide-title.is-long { font-size: clamp(32px, 9vw, 52px); }
+  .slide-text { bottom: 108px; gap: 10px; }
+  .slide-title { font-size: clamp(48px, 16vw, 96px); }
+  .slide-title.is-long { font-size: clamp(40px, 12vw, 72px); }
+  .wave-word { font-size: clamp(3rem, 18vw, 22vw); }
+  .span-wide .card-media { aspect-ratio: 16 / 9; }
   .hero-nav { bottom: 40px; gap: 6px; }
   .dot { flex: 1 1 0; }
   .grid, .grid.cols-2, .grid.cols-3 { --cols: 2; gap: 36px 10px; }

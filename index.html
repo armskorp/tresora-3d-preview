@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,400;0,500;0,600;1,400&family=DM+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap">
-  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="assets/css/styles.css?v=3">
 </head>
 <body>
   <a class="skip" href="#shop">Skip to collection</a>
@@ -174,7 +174,7 @@
     <div id="shop">
       <section class="section" id="city" aria-labelledby="cities-title">
         <header class="zhead">
-          <h2 id="cities-title" data-split>Cities</h2>
+          <h2 id="cities-title" data-split data-play>Cities</h2>
           <p>Paris, Barcelona, New York, Amalfi.</p>
           <a href="https://tresoragift.com/collections/all?cat=city">View all 4</a>
         </header>
@@ -222,9 +222,14 @@
         </div>
       </section>
 
+      <section class="word-band" aria-label="Gift boxes">
+        <img src="assets/img/hero-paris.webp" width="1800" height="1013" alt="The open Paris gift box" loading="lazy">
+        <h2 class="wave-word" data-split data-play>GIFT BOXES</h2>
+      </section>
+
       <section class="section" id="art" aria-labelledby="art-title">
         <header class="zhead">
-          <h2 id="art-title" data-split>Art</h2>
+          <h2 id="art-title" data-split data-play>Art</h2>
           <p>Klimt, Vermeer, Van Gogh, Caravaggio, Sargent.</p>
           <a href="https://tresoragift.com/collections/all?cat=art">View all 6</a>
         </header>
@@ -296,7 +301,7 @@
 
       <section class="section" id="home" aria-labelledby="home-title">
         <header class="zhead">
-          <h2 id="home-title" data-split>Atelier Home</h2>
+          <h2 id="home-title" data-split data-play>Atelier Home</h2>
           <p>Handmade decorative glass.</p>
           <a href="https://tresoragift.com/collections/all?cat=home">View all 7</a>
         </header>
@@ -341,7 +346,7 @@
               <p class="card-price">From $17.00</p>
             </div>
           </a>
-          <a class="card" href="https://tresoragift.com/products/gothic-nocturne-decorative-glass-bottle">
+          <a class="card span-wide" href="https://tresoragift.com/products/gothic-nocturne-decorative-glass-bottle">
             <div class="card-media">
               <img class="img-primary" src="assets/img/card-gothic-nocturne.webp" width="1200" height="1500" alt="Gothic Nocturne Handcrafted Decorative Glass Bottle" loading="lazy">
               <img class="img-alt" src="assets/img/card-gothic-nocturne-alt.webp" width="1200" height="1500" alt="" aria-hidden="true" loading="lazy">
@@ -355,22 +360,24 @@
       </section>
     </div>
 
-    <section class="section reviews" id="reviews" aria-labelledby="reviews-title">
-      <header class="zhead">
-        <h2 id="reviews-title" data-split>Reviews</h2>
-      </header>
-      <p class="review-line">
-        <strong>5.00</strong>
-        <span class="stars" aria-hidden="true">★★★★★</span>
-        <span>from 4 verified reviews on the live store.</span>
-        <a href="https://tresoragift.com/#reviews">Read reviews at tresoragift.com</a>
-      </p>
+    <section class="promo" id="reviews" aria-labelledby="reviews-title">
+      <img class="promo-bg" src="assets/img/hero-van-gogh.webp" width="1800" height="1013" alt="The open Van Gogh Almond Blossom gift box" loading="lazy">
+      <div class="promo-inner">
+        <h2 id="reviews-title" data-split data-play>Reviews</h2>
+        <p class="review-line">
+          <strong>5.00</strong>
+          <span class="stars" aria-hidden="true">★★★★★</span>
+          <span>from 4 verified reviews</span>
+        </p>
+        <a class="news-link" href="https://tresoragift.com/#reviews">Read reviews at tresoragift.com</a>
+      </div>
     </section>
 
-    <section class="section news-sec" aria-labelledby="news-title">
-      <div class="news">
-        <h2 id="news-title" data-split>Newsletter</h2>
-        <p>New city and art collections, a few times a year.</p>
+    <section class="promo" aria-labelledby="news-title">
+      <img class="promo-bg" src="assets/img/hero-caravaggio-green.webp" width="1800" height="1013" alt="The open Caravaggio Bacchus wine gift box" loading="lazy">
+      <div class="promo-inner">
+        <h2 id="news-title" data-split data-play>Newsletter</h2>
+        <p class="lede">New city and art collections, a few times a year.</p>
         <a class="news-link" href="https://tresoragift.com">Subscribe on the live store</a>
       </div>
     </section>
@@ -427,6 +434,6 @@
 
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js" defer></script>
-  <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/main.js?v=3" defer></script>
 </body>
 </html>
