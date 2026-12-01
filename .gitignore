@@ -1,0 +1,5 @@
+.env
+.env.*
+screenshots/
+.DS_Store
+*.local
